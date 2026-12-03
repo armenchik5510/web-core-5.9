@@ -16,35 +16,33 @@
       <div class="right">
         <h1>Get iintoo it today</h1>
         <p>There is no charge or obligation upon registration</p>
-        <br />
+        <form>
         <div class="buttons">
-          <button class="fb">
+          <button class="btn fb" type="button">
             <img src="./img/facebook.svg" alt="" />
             Register with Facebook
           </button>
-          <button class="in">
+          <button class="btn in" type="button">
             <img src="./img/linkedin.svg" alt="" />
             Register with Linkedin
           </button>
         </div>
-        <br />
         <div class="or">
           <hr />
           <span>OR</span>
           <hr />
         </div>
-        <br />
         <div class="inputs">
-          <label class="email"> Email <input type="email" /> </label>
-          <label class="phone"> Phone <input type="tels" /> </label>
+          <label class="field"> Email <input type="email" /> </label>
+          <label class="field"> Phone <input type="tel" /> </label>
         </div>
-        <br /><br />
-        <h2>What type of investor are you?</h2>
+        <fieldset>
+        <legend>What type of investor are you?</legend>
         <p>Select the type of investor you are below.</p>
-        <br />
         <div class="investor">
           <span>
-            <input type="radio" name="investor" />Individual
+            <input type="radio" name="investor" id="Individual"/>
+            <label for="Individual">Individual</label>
             <span class="info"
               >ⓘ<span class="text"
                 >I am a natural person investing on my own behalf as a sole
@@ -53,7 +51,8 @@
             ></span
           >
           <span>
-            <input type="radio" name="investor" />Business
+            <input type="radio" name="investor" id="business"/>
+            <label for="business">Business</label>
             <span class="info"
               >ⓘ<span class="text"
                 >I am a natural person investing on my own behalf as a sole
@@ -62,7 +61,8 @@
             ></span
           >
           <span>
-            <input type="radio" name="investor" />IRA
+            <input type="radio" name="investor" id="ira"/>
+            <label for="ira">IRA</label>
             <span class="info"
               >ⓘ<span class="text"
                 >I am a natural person investing on my own behalf as a sole
@@ -71,21 +71,26 @@
             ></span
           >
           <span>
-            <input type="radio" name="investor" />Trust
+            <input type="radio" name="investor" id="trust"/>
+            <label for="trust">Trust</label>
             <span class="info"
               >ⓘ<span class="text"
                 >I am a natural person investing on my own behalf as a sole
                 owner, joint tenant, or tenant in common.</span
-              ></spans
+              ></span
             ></span
           >
         </div>
+        </fieldset>
         <div class="agree">
-          <input type="checkbox" />
+          <input type="checkbox" id="agree"/>
+          <label for="agree">
           I agree to the terms and receiving notification from iintoo
+          </label>
           <a href="#">view full terms</a>
         </div>
-        <button class="create">Create Account</button>
+        <button class="btn create" type="submit">Create Account</button>
+        </form>
       </div>
     </div>
   </body>

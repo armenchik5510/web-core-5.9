@@ -1,194 +1,202 @@
-body{
-    background-color: #EFF6FF;
-    font-family: Barlow, sans-serif;
-    padding: 0;
-    margin: 0;
-    height: 100vh;
-    display: flex;
-    align-items: center;
+@font-face {
+  font-family: Barlow;
+  src: url("fonts/barlow/Barlow-Regular.otf");
 }
-h1{
-    color:#7b8a92;
+* {
+  box-sizing: border-box;
 }
-h2{
-    color: #7b8a92;
-    font-weight: 400;
+body {
+  background-color: #eff6ff;
+  font-family: Barlow, sans-serif;
+  padding: 0;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
 }
-p{
-    color: #96a5b1;
+h1 {
+  color: #7b8a92;
 }
-.container{
-    display: flex;
-    background-color: #ffffff;
-    box-shadow: 0 0 20px #dddddd;
-    height: 90vh;
-    width: 90%;
-    margin: 0 auto;
+legend {
+  color: #7b8a92;
+  font-weight: 400;
+  font-size: 24px;
+  padding: 0;
 }
-.left{
-    width: 55%;
-    position: relative;
+p {
+  color: #96a5b1;
 }
-.left .logo{
-    position: absolute;
-    top: 40px;
-    left: 40px;
-    width: 120px;
-    height: auto;
+.container {
+  display: flex;
+  background-color: #ffffff;
+  box-shadow: 0 0 20px #dddddd;
+  height: 90vh;
+  width: 90%;
+  margin: 0 auto;
 }
-img{
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
+.left {
+  width: 55%;
+  position: relative;
 }
-.right{
-    width: 45%;
-    padding: 20px 50px;
-    box-sizing: border-box;
+.left .logo {
+  position: absolute;
+  top: 40px;
+  left: 40px;
+  width: 120px;
+  height: auto;
 }
-.buttons{
-    display: flex;
-    gap: 20px;
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
-.buttons button{
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    gap: 15px;
-    padding-left: 10px;
-    width: 50%;
-    height: 40px;
-    border: none;
+.right {
+  width: 45%;
+  padding: 20px 50px;
 }
-.buttons img{
-    width: 20px;
-    height: 20px;
+.buttons {
+  display: flex;
+  margin-top: 20px;
+  gap: 20px;
 }
-.fb{
-    background-color: #255a9b;
-    color: #ffffff;
+.btn {
+  width: 50%;
+  height: 40px;
+  border: none;
+  color: #ffffff;
 }
-.in{
-    background-color: #0076b6;
-    color: #ffffff;
+.buttons button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 15px;
+  padding-left: 10px;
 }
-.or{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-top: 20px;
-    margin-bottom: 20px;
-    color: #2a4a5c;
-    gap: 10px;
-    font-size: 12px;
+.buttons img {
+  width: 20px;
+  height: 20px;
 }
-.or hr{
-    width: 20%;
-    border: none;
-    border-top: 1px solid;
-    margin: 0;
+.fb {
+  background-color: #255a9b;
 }
-.inputs{
-    display: flex;
-    gap: 20px;
+.in {
+  background-color: #0076b6;
 }
-.inputs input{
-    display: block;
-    width: 100%;
-    height: 25px;
-    border: none;
-    outline: none;
-    padding: 0;
-    background-color: transparent;
-    font-size: 16px;
-    color: #2a4a5c;
-    font-family: inherit;
+.or {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  color: #2a4a5c;
+  gap: 10px;
+  font-size: 12px;
 }
-.email, .phone{
-    width: 50%;
-    height: 60px;
-    border: 1px solid #eeeeee;
-    padding: 5px 10px;
-    font-size: 14px;
-    color: #afafaf;
-    background-color: #ffffff;
-    box-sizing: border-box;
+.or hr {
+  width: 20%;
+  border: none;
+  border-top: 1px solid;
+  margin: 0;
 }
-.email:focus-within,
-.phone:focus-within{
-    border-left-color: #3698fb;
+.inputs {
+  display: flex;
+  margin-bottom: 40px;
+  gap: 20px;
 }
-.investor{
-    display: flex;
-    gap: 40px;
-    align-items: center;
-    color: #2a4a5c;
-    position: relative;
-    margin-bottom: 100px;
+.field input {
+  display: block;
+  width: 100%;
+  height: 25px;
+  border: none;
+  outline: none;
+  padding: 0;
+  background-color: transparent;
+  font-size: 16px;
+  color: #2a4a5c;
+  font-family: inherit;
 }
-.investor input{
-    width: 15px;
-    height: 15px;
-    appearance: none;
-    border: 1px solid #afafaf;
-    border-radius: 50%;
-    cursor:pointer;
+.field {
+  width: 50%;
+  height: 60px;
+  border: 1px solid #eeeeee;
+  padding: 5px 10px;
+  font-size: 14px;
+  color: #afafaf;
+  background-color: #ffffff;
 }
-.investor input:checked{
-    border: 4px solid #3698fb;
+.field:focus-within {
+  border-left-color: #3698fb;
 }
-.info{
-    color: #afafaf;
-    font-size: 9px;
-    width: auto;
-    margin: 0;
-    padding: 0;
-    margin-top: 5px;
-   
-    cursor: pointer;
+fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
 }
-.info:hover .text{
-    display: block;
+.investor {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  color: #2a4a5c;
+  position: relative;
+  margin-bottom: 100px;
+  margin-top: 20px;
 }
-.investor > span{
-    display: flex;
-    align-items: center;
-    gap: 5px;
+.investor input {
+  width: 15px;
+  height: 15px;
+  appearance: none;
+  border: 1px solid #afafaf;
+  border-radius: 50%;
+  cursor: pointer;
 }
-.text{
-    width: 250px;
-    background-color: #ffffff;
-    color: #afafaf;
-    padding: 10px;
-    margin-top: 20px;
-    box-shadow:0 2px 10px #eeeeee ;
-    font-size: 12px;
-    border-radius: 4px;
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    z-index: 1;
+.investor input:checked {
+  border: 4px solid #3698fb;
 }
-@font-face{
-    font-family: Barlow;
-    src: url("fonts/barlow/Barlow-Regular.otf");
+.info {
+  color: #afafaf;
+  font-size: 9px;
+  width: auto;
+  margin: 0;
+  padding: 0;
+  margin-top: 5px;
+
+  cursor: pointer;
 }
-.agree{
-    margin-top: 50px;
-    font-size: 12px;
-    color: #afafaf;
+.info:hover .text {
+  display: block;
 }
-.agree a{
-    color: #3698fb;
+.investor > span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
 }
-.create{
-    background-color: #3698fb;
-    color: #ffffff;
-    width: 50%;
-    height: 40px;
-    border: none;
-    border-radius: 4px;
-    margin-top: 20px;
+.text {
+  width: 250px;
+  background-color: #ffffff;
+  color: #afafaf;
+  padding: 10px;
+  margin-top: 20px;
+  box-shadow: 0 2px 10px #eeeeee;
+  font-size: 12px;
+  border-radius: 4px;
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 1;
+}
+.agree {
+  margin-top: 50px;
+  font-size: 12px;
+  color: #afafaf;
+}
+.agree a {
+  color: #3698fb;
+}
+.create {
+  background-color: #3698fb;
+  border-radius: 4px;
+  margin-top: 20px;
 }
